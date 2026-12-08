@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hugging Face cache
+.cache/
+huggingface_cache/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+
+# Trained models and checkpoints
+**/emotion_model_results/
+**/saved_emotion_model/
+**/checkpoint-*/
+*.safetensors
+*.pt
+*.pth
